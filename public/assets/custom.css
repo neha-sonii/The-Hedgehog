@@ -1,0 +1,90 @@
+section.relative.min-h-screen {
+  padding-top: 6.5rem;
+  padding-bottom: 2.5rem;
+}
+
+section.relative.min-h-screen .absolute.inset-0 > img[src$="hero-cafe-Br71UOGu.jpg"] {
+  object-position: center 30%;
+  transform: scale(1.1);
+  transform-origin: center;
+  filter: saturate(0.76) brightness(0.8) contrast(1.04);
+}
+
+section.relative.min-h-screen .absolute.inset-0 > div.absolute.inset-0 {
+  background: linear-gradient(
+    180deg,
+    rgba(25, 26, 30, 0.58) 0%,
+    rgba(25, 26, 30, 0.34) 44%,
+    rgba(25, 26, 30, 0.7) 100%
+  );
+}
+
+section.relative.min-h-screen > div:nth-child(2),
+section.relative.min-h-screen > div:nth-child(3) {
+  display: none;
+}
+
+section.relative.min-h-screen > .relative.z-10.text-center.px-6.max-w-4xl {
+  transform: translateY(4.25rem);
+  text-shadow: 0 10px 28px rgba(10, 10, 12, 0.34);
+}
+
+section.relative.min-h-screen > .relative.z-10.text-center.px-6.max-w-4xl > p:first-child {
+  color: hsl(38 80% 55%);
+}
+
+section.relative.min-h-screen > .relative.z-10.text-center.px-6.max-w-4xl h1,
+section.relative.min-h-screen > .relative.z-10.text-center.px-6.max-w-4xl > p:not(:first-child) {
+  color: rgba(248, 244, 238, 0.98);
+}
+
+div.min-h-screen.bg-background > section:nth-of-type(6) > div > div:last-child {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding: 0 0 0.75rem;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+div.min-h-screen.bg-background > section:nth-of-type(6) > div > div:last-child > div {
+  width: calc(100vw - 3rem);
+  min-width: calc(100vw - 3rem);
+  max-width: calc(100vw - 3rem);
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+}
+
+div.min-h-screen.bg-background > section:nth-of-type(6) > div > div:last-child::-webkit-scrollbar {
+  display: none;
+}
+
+div.min-h-screen.bg-background > section:nth-of-type(6) > div > div:last-child > div p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  section.relative.min-h-screen {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  section.relative.min-h-screen .absolute.inset-0 > img[src$="hero-cafe-Br71UOGu.jpg"] {
+    object-position: center 26%;
+    transform: scale(1.06);
+  }
+
+  section.relative.min-h-screen > .relative.z-10.text-center.px-6.max-w-4xl {
+    transform: translateY(3.25rem);
+  }
+
+  div.min-h-screen.bg-background > section:nth-of-type(6) > div > div:last-child > div {
+    width: 19rem;
+    min-width: 19rem;
+    max-width: 19rem;
+  }
+}
